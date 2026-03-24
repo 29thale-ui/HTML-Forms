@@ -15,11 +15,15 @@
           <legend>Text Inputs</legend>
           <label> First Name:  </label>
           <input type="text" name="first_name" placeholder="Your First Name"/><br />
-          <!-- add onother label and input for a text input for last name -->
+          
+          <!-- add another label and input for a text input for last name -->
+          <label> Last Name: </label>
+          <input type="text" name="last_name" placeholder="Your Last Name"/><br />
 
           <!--add another label and input for a date input for today's date -->
+          <label> Today's Date: </label>
+          <input type="date" name="today_date" />
         </fieldset>
-        
         
         <fieldset>
           <legend>Radio Buttons</legend>
@@ -28,19 +32,33 @@
           <label>1st Lunch </label><br />
           <input type="radio" name="lunch" value="2nd" />
           <label>2nd Lunch</label>
+          
           <!-- add another paragraph and radio buttons for which day you like best, A days or B days -->
+          <p>Which day do you like best?</p>
+          <input type="radio" name="day_pref" value="A" />
+          <label>A Day</label><br />
+          <input type="radio" name="day_pref" value="B" />
+          <label>B Day</label>
         </fieldset>
-        
         
         <fieldset>
           <legend>Check Boxes</legend>
           <p>What toppings do you like on your pizza?</p>
           <input type="checkbox" name="topping1" value="cheese" />
-          <label>Cheese<br /></label>
+          <label>Cheese</label><br />
+          
           <!-- add the other checkboxes for pizza toppings here -->   
+          <input type="checkbox" name="topping2" value="pepperoni" />
+          <label>Pepperoni</label><br />
+          <input type="checkbox" name="topping3" value="mushrooms" />
+          <label>Mushrooms</label><br />
+          <input type="checkbox" name="topping4" value="sausage" />
+          <label>Sausage</label>
         </fieldset>
         
         <!-- add a submit input with the value of Submit Your Info below -->
+        <br />
+        <input type="submit" value="Submit Your Info" />
       </form>
     </main>
   </body>
